@@ -43,12 +43,6 @@ export default function Card({
       </p>
 
       <div className="flex flex-wrap items-center gap-4 border-t border-slate-100 pt-4 text-sm">
-        <Link
-          href={`/todos/${todo.id}`}
-          className="font-medium text-slate-900 hover:underline"
-        >
-          View
-        </Link>
 
         <button
           onClick={() => onEdit(todo)}
